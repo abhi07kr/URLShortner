@@ -103,4 +103,4 @@ Response:
 
 ## License
 
-This project is open for anyone to use and improve. No strings attached.
+This project is open for anyone to use and improve, under Apache 2.0 of course.
